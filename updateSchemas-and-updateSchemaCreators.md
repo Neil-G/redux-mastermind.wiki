@@ -34,3 +34,7 @@ uS that get data from an api endpoint, and update the store based on that data
 ```
  
 
+## Naming conventions
+
+uSC's should start with "create", "update", "delete", "set", "getAll", or "setAll", and end with the branch or location being affected. 
+
